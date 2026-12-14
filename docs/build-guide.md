@@ -4,7 +4,7 @@
 
 Enigma_01 は、キーピッチ17mmの狭ピッチ40%キーボードのキットです。はんだ付けからご自身で組み立てます。
 
-<!-- 絵 draw_done（自動生成: 40_Scripts\個人\100_KeyboardCase\buildguide\make_scenes.py --kbd Enigma01）：組み上がった状態を斜め前から -->
+<!-- 絵 draw_done（自動生成: 40_Scripts\個人\100_KeyboardCase\cli\kc.py guide --model Enigma01）：組み上がった状態を斜め前から -->
 <img src="img/draw_done.png" alt="完成イメージ" style="width: 100%; max-width: 600px; height: auto;">
 
 > [!NOTE]

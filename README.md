@@ -29,8 +29,8 @@ Enigma_01は**17mm狭ピッチ40%キーボード**の組み立てキットです
 + 薄型のケース
 
 ### 外観
-寸法は(**W180×D100×H18mm**)で**iPad mini**にも収まります。  
-TODO: 薄型ケースの寸法に更新する。
+寸法は(**W183×D103×H10.7mm**)で**iPad mini**にも収まります。  
+高さは、右奥の電源ボタンのまわりだけ14.3mmです（キースイッチ・キーキャップ・滑り止めは含みません）。
 背面の傾斜（チルト）はありませんが、**ロープロ×狭ピッチ**により**違和感の少ない打鍵感**です。
 <img src="docs/img/size.jpg" alt="製品画像" style="width: 100%; max-width: 600px; height: auto;">
 
@@ -45,7 +45,7 @@ TODO: 薄型ケースの寸法に更新する。
 ## 2. キットの内容
 ### 2-1. キットに入っているもの
 
-<!-- 絵 draw_parts_exploded（自動生成: 40_Scripts\個人\100_KeyboardCase\buildguide\make_scenes.py --kbd Enigma01）：部品の重なり -->
+<!-- 絵 draw_parts_exploded（自動生成: 40_Scripts\個人\100_KeyboardCase\cli\kc.py guide --model Enigma01）：部品の重なり -->
 <img src="docs/img/draw_parts_exploded.png" alt="部品の重なり" style="width: 100%; max-width: 600px; height: auto;">
 
 基板・電子部品・ケース一式が入っています。**はんだ付けはご自身で行います**（電源ボタンと、加工が要る2か所のソケットは、はんだ付けしてお届けします）。  
