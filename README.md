@@ -20,7 +20,7 @@ Enigma_01は**17mm狭ピッチ40%キーボード**の組み立てキットです
 + 設計者向けのリポジトリも[公開](https://github.com/nazuna293/zmk-keyboard-Enigma_01)しています。
 
 > [!NOTE]
-> **完成品をお持ちの方へ**：組み立て済みでお届けした完成品の使い方は、[完成品の版のページ](https://github.com/nazuna293/Enigma_01/tree/40b5d13cd6acabd841759af384a4d29d9bb1a114)をご覧ください。ファームウェアは、新しいもの（DYA 版・公式版）も書き込めます。注意点は[ユーザー向けリポジトリ](https://github.com/nazuna293/zmk-Enigma_01-user-config#完成品をお持ちの方へ)にあります。
+> **完成品をお持ちの方へ**：組み立て済みでお届けした完成品の使い方は、[完成品の版のページ](https://github.com/nazuna293/Enigma_01/tree/be4fd81a1f595209a301dc2f24acc37bad779dec)をご覧ください。ファームウェアは、新しいもの（DYA 版・公式版）も書き込めます。注意点は[ユーザー向けリポジトリ](https://github.com/nazuna293/zmk-Enigma_01-user-config#完成品をお持ちの方へ)にあります。
 
 ### 特徴
 + ZMK Firmwareによる無線接続対応
@@ -75,9 +75,9 @@ Enigma_01は**17mm狭ピッチ40%キーボード**の組み立てキットです
 17mm狭ピッチに対応したキーキャップをいくつか紹介します。
 |商品|軸|取扱先|
 |:-|:-|:-|
-|[Nazuna_pick](https://nazuna293.booth.pm/items/7265342)|Cherry MX軸|booth（オリジナル。狭ピッチのMX軸で**誤タッチしづらい**ことに重点を置いた設計）|
-|junana mx|Cherry MX軸|[booth](https://decentkeyboards.booth.pm)|
-|Kotori Blank(Proto)|Cherry MX軸|[booth](https://shakupan.booth.pm/items/6781056)|
+|[Nazuna_pick](https://nazuna293.booth.pm/items/7265342)|Cherry MX軸|BOOTH（オリジナル。狭ピッチのMX軸で**誤タッチしづらい**ことに重点を置いた設計）|
+|junana mx|Cherry MX軸|[BOOTH](https://decentkeyboards.booth.pm)|
+|Kotori Blank(Proto)|Cherry MX軸|[BOOTH](https://shakupan.booth.pm/items/6781056)|
 |Chosfox|Choc v1軸|[遊舎工房](https://shop.yushakobo.jp/products/6143)|
 
 > Cherry MX軸のキーキャップは **Choc v2** に対応します。
@@ -120,7 +120,7 @@ Enigma_01は**17mm狭ピッチ40%キーボード**の組み立てキットです
 
 ## 5. 注意事項
 > [!CAUTION]
-> リポバッテリーは、扱いを誤ると発火・発煙のおそれがあります。保護回路付きのものを使い、つなぐ前に必ず極性を確かめてください。極性が逆のもの・確かめられないものはつながず、線の入れ替えなどの改造もしないでください。発熱・膨らみ・におい・煙などの異常があれば、すぐに使用をやめてください。参考：[電池工業会の安全情報](https://www.baj.or.jp/battery/safety/safety16.html)
+> リポバッテリーは、扱いを誤ると発火・発煙のおそれがあります。保護回路付きのものを使い、つなぐ前に必ず極性を確かめてください。極性が逆のもの・確かめられないものはつながず、線の入れ替えなどの改造もしないでください。発熱・膨らみ・におい・煙などの異常があれば、すぐに使用をやめてください。参考：[電池工業会の安全情報](https://www.baj.or.jp/safety/rechargeble_battery/safety16.html)
 
 * 本製品は個人が趣味で設計したものであり、市販品と同等の品質や安全性は保証できません。また、本製品に関する違反指摘や自警行為はご遠慮ください。 
 * 製品の組み立てや使用において発生した怪我や事故、その他の損害について、販売者は一切の責任を負いません。電子部品の取り扱いやハンダ付け作業は十分に注意して安全な環境で行ってください。
@@ -130,5 +130,5 @@ Enigma_01は**17mm狭ピッチ40%キーボード**の組み立てキットです
 |日付|内容|
 |:-|:-|
 |2026-11-24|分解と組み立て直し・ファームウェアの書き込みのページを追加|
-|2026-11-25|組み立てキット・薄型ケースの版に変更。ビルドガイドを追加し、完成品向けのユーザーガイド・タクトスイッチキットのページを削除。完成品をお持ちの方は、[完成品の版のページ](https://github.com/nazuna293/Enigma_01/tree/40b5d13cd6acabd841759af384a4d29d9bb1a114)をご覧ください|
+|2026-11-25|組み立てキット・薄型ケースの版に変更。ビルドガイドを追加し、完成品向けのユーザーガイド・タクトスイッチキットのページを削除。完成品をお持ちの方は、[完成品の版のページ](https://github.com/nazuna293/Enigma_01/tree/be4fd81a1f595209a301dc2f24acc37bad779dec)をご覧ください|
 |2026-12-14|ファームウェア（DYA 版・公式版）を Releases で公開。外寸を薄型ケースの値に更新。完成品をお持ちの方への案内を冒頭に追加|
