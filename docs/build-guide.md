@@ -457,6 +457,8 @@ Choc v1 のキースイッチを使う場合は、最下段の**左から4つ目
 | S の位置 | US 配列のパソコン用に戻す |
 | D の位置 | ZMK Studio・DYA Studio のロックを解除する（`studio_unlock`） |
 | 最下段の左端 | ファームの書き込み待ちにする（`bootloader`） |
+| 最下段の左から2つ目 | キーボードを再起動する（`sys_reset`） |
+| 右側の3列（I・O・P、K・L・`:`、`,`・↑・`/` の位置） | PrintScreen・ScrollLock・Pause／Insert・Home・PageUp／Delete・End・PageDown |
 
 - **JIS 配列のパソコンでは、最初に一度「A の位置」で JIS 用にしてください**。記号（`@` `:` `"` など）の位置が合います。切り替えた状態は、電源を切っても残ります
 - キーの並び全体は、[初期キーマップ](https://github.com/nazuna293/zmk-Enigma_01-user-config#初期キーマップ)にあります
