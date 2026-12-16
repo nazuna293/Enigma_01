@@ -41,6 +41,9 @@
 2. 「ロックされている」と出たら、B を押したまま D の位置（`studio_unlock`）を押す
 3. レイアウトの選択で、自分の配列（1.5u か 2.0u）を選ぶ
 
+> [!WARNING]
+> 1.0u のファームを 1.5u・2.0u に切り替えて使うと、**Enter を使う同時押し**（`:`＋Enter の変換、BS＋Enter の Macro のレイヤー、Num のレイヤーの Enter＋`/`）が、Enter ではなく **← の位置**で働くおそれがあります。ZMK の同時押しは、切り替えた後の配列のキーの番号で決まるためです（実機で確認中）。DYA 版なら、DYA Studio で同時押しのキーを選び直せます。
+
 詳しい画面は、ユーザー向けリポジトリの [ZMK Studio](https://github.com/nazuna293/zmk-Enigma_01-user-config/blob/dya/docs/ZMK_Studio.md)・[DYA Studio](https://github.com/nazuna293/zmk-Enigma_01-user-config/blob/dya/docs/DYA_Studio.md) の説明にあります。
 
 ## キーマップを変える
